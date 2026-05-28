@@ -53,10 +53,10 @@ DnDn 프로젝트 진행 과정에서 작성한 기획, 설계, 화면, 테스�
 
 | 문서 | 설명 | 링크 |
 | :--- | :--- | :--- |
-| 기획서 | 프로젝트 배경, 목표, 서비스 방향성, 주요 기능을 정리한 문서 | 준비 중 |
-| WBS | 개발 일정, 담당 업무, 진행 계획을 정리한 문서 | 준비 중 |
-| 요구사항 명세서 | 기능 요구사항과 비기능 요구사항을 정리한 문서 | 준비 중 |
-| 화면 설계서 | 주요 화면 흐름과 UI 구성을 정리한 문서 | 준비 중 |
+| 기획서 | 프로젝트 배경, 목표, 서비스 방향성, 주요 기능을 정리한 문서 | (https://docs.google.com/document/d/1sWc9Jkv1IJ1b2f6MWZsRkTO-FRbW_NpE/edit?usp=sharing&ouid=106232743371302790593&rtpof=true&sd=true) |
+| WBS | 개발 일정, 담당 업무, 진행 계획을 정리한 문서 | (https://docs.google.com/spreadsheets/d/1zKD-VeyADUBgm0aWjMegf7iwteayjSAPxC_qzSimDQM/edit?usp=sharing) |
+| 요구사항 명세서 | 기능 요구사항과 비기능 요구사항을 정리한 문서 | (https://docs.google.com/spreadsheets/d/1fuJQMvBLo1qCz4FHHyBuD-mh7SdobIo3/edit?usp=sharing&ouid=106232743371302790593&rtpof=true&sd=true)|
+| 화면 설계서 | 주요 화면 흐름과 UI 구성을 정리한 문서 | (https://www.figma.com/design/3qUOzFW9Z5LsfDC3M57mxj/Untitled?t=AWaj1tmgtFtOj7Ns-1) |
 | Figma | 프론트엔드 화면 설계와 사용자 시나리오를 정리한 화면 설계 자료 | (https://www.figma.com/design/3qUOzFW9Z5LsfDC3M57mxj/DnDn-%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84%EC%84%9C?node-id=0-1&p=f&t=3GcauKLqDw3TGEZ0-0)) |
 
 ### 작성 목적
