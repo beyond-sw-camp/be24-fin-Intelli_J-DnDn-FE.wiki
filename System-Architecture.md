@@ -8,7 +8,7 @@ DnDn은 건설 현장의 공정계획, 작업지시, 공사일보, 인력 배치
 
 ## 1. 전체 시스템 아키텍처
 
-<img width="100%" alt="DnDn 시스템 아키텍처" src="https://github.com/user-attachments/assets/faf39b0b-aacf-454a-8e34-906e92b36e78" />
+<img width="100%" alt="DnDn 시스템 아키텍처" src="https://github.com/user-attachments/assets/7bb5c79f-2474-4b3e-a682-8d2487ce1754" />
 
 ---
 
