@@ -155,7 +155,7 @@ DnDn 프로젝트 진행 과정에서 작성한 기획, 설계, 화면, 테스�
 ```md
 | 문서 | 설명 | 링크 |
 | :--- | :--- | :--- |
-| 기획서 | 프로젝트 배경, 목표, 주요 기능 정의 | [기획서 보기](링크) |
+| 피그마 | 프론트 | [피그 보기](https://www.figma.com/design/3qUOzFW9Z5LsfDC3M57mxj/DnDn-%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84%EC%84%9C?node-id=0-1&p=f&t=3GcauKLqDw3TGEZ0-0) |
 ```
 
 ### 관리 기준
