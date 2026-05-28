@@ -11,8 +11,6 @@
 ### 1. 🏗️ [시스템 아키텍처](System-Architecture)
 > DnDn 서비스의 전체 인프라 구조와 프론트엔드가 백엔드 API, DB, Redis, 외부 API와 연결되는 흐름을 확인합니다.
 
-<img width="40%" alt="DnDn 시스템 아키텍처" src="https://github.com/user-attachments/assets/faf39b0b-aacf-454a-8e34-906e92b36e78" />
-
 ---
 
 ### 2. 🖥️ [상세 서비스 화면](Service-Screens)
