@@ -80,7 +80,7 @@ DnDn 프로젝트 진행 과정에서 작성한 기획, 설계, 화면, 테스�
 | ERD | 주요 도메인 테이블과 관계 구조를 정리한 문서 | 준비 중 |
 | 시스템 아키텍처 | 프론트엔드, 백엔드, DB, Redis, Kubernetes 구성도를 정리한 문서 | [System-Architecture](System-Architecture) |
 | API 명세서 | 프론트엔드와 백엔드 간 요청/응답 구조를 정리한 문서 | 준비 중 |
-| Redis 설계 문서 | 분산락, 캐시 Key naming, TTL 정책을 정리한 문서 | 준비 중 |
+| Redis 설계 문서 | 분산락, 캐시 Key naming, TTL 정책을 정리한 문서 | (https://www.figma.com/design/3qUOzFW9Z5LsfDC3M57mxj/DnDn-%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84%EC%84%9C?node-id=0-1&p=f&t=3GcauKLqDw3TGEZ0-0)) |
 
 ### 작성 목적
 
