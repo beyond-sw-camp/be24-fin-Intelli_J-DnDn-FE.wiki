@@ -41,7 +41,9 @@ DnDn Frontend는 사이드바 메뉴를 기준으로 화면을 구성했습니�
 <details>
 <summary><h2>2. 일정 관리</h2></summary>
 <br/>
+
 [일정관리 페이지 시연 영상 바로가기](https://github.com/beyond-sw-camp/be24-fin-Intelli_J-DnDn-FE/wiki/%EC%9D%BC%EC%A0%95-%EA%B4%80%EB%A6%AC-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%99%94%EB%A9%B4)
+
 <br/><br/>
 
 일정 관리 영역은 공정계획, 작업지시, 공사일보를 중심으로 현장의 작업 흐름을 관리하는 화면입니다.
