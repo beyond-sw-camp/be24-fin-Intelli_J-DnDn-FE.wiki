@@ -191,6 +191,10 @@ ESG 대시보드 화면에서는 선택한 공사현장과 작업구역별 ESG �
 <summary><h2>4. 현장 정보</h2></summary>
 <br/>
 
+[현장 정보 페이지 시연 영상 바로가기](https://github.com/beyond-sw-camp/be24-fin-Intelli_J-DnDn-FE/wiki/%ED%98%84%EC%9E%A5-%EC%A0%95%EB%B3%B4-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%99%94%EB%A9%B4)
+
+<br/>
+
 현장 정보 영역은 날씨, 위험 요소, 중장비 입출차 상태를 관리하는 화면입니다.
 
 ### 🌦️ 기상 관제
@@ -229,6 +233,10 @@ ESG 대시보드 화면에서는 선택한 공사현장과 작업구역별 ESG �
 <summary><h2>5. 문서 관리</h2></summary>
 <br/>
 
+[문서 관리 페이지 시연 영상 바로가기](https://github.com/beyond-sw-camp/be24-fin-Intelli_J-DnDn-FE/wiki/%EB%AC%B8%EC%84%9C-%EA%B4%80%EB%A6%AC-%ED%99%94%EB%A9%B4)
+
+<br/>
+
 ### 📁 업로드 문서
 
 문서 관리 화면에서는 공사 관련 문서와 파일을 업로드하고 관리할 수 있습니다.
@@ -247,6 +255,10 @@ ESG 대시보드 화면에서는 선택한 공사현장과 작업구역별 ESG �
 
 <details>
 <summary><h2>6. 시스템 관리</h2></summary>
+<br/>
+
+[시스템 관리 페이지 시연 영상 바로가기](https://github.com/beyond-sw-camp/be24-fin-Intelli_J-DnDn-FE/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B4%80%EB%A6%AC%EC%9E%90-%EA%B6%8C%ED%95%9C-%E2%80%90-%ED%98%84%EC%9E%A5-%EA%B3%84%EC%A0%95-%EA%B4%80%EB%A6%AC-%ED%99%94%EB%A9%B4)
+
 <br/>
 
 시스템 관리 영역은 사용자 계정, 권한, 공사현장 정보를 관리하는 화면입니다.
