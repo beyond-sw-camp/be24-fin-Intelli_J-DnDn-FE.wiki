@@ -44,7 +44,7 @@ DnDn Frontend는 사이드바 메뉴를 기준으로 화면을 구성했습니�
 
 일정 관리 영역은 공정계획, 작업지시, 공사일보를 중심으로 현장의 작업 흐름을 관리하는 화면입니다.
 
-### 📊 ESG 대시보드
+### [📊 ESG 대시보드](https://github.com/beyond-sw-camp/be24-fin-Intelli_J-DnDn-FE/wiki/%EC%9D%BC%EC%A0%95-%EA%B4%80%EB%A6%AC-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%99%94%EB%A9%B4)
 
 ESG 대시보드 화면에서는 선택한 공사현장과 작업구역별 ESG 점수 및 세부 성과를 확인할 수 있습니다.
 
