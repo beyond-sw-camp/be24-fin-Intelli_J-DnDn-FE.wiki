@@ -153,6 +153,10 @@ ESG 대시보드 화면에서는 선택한 공사현장과 작업구역별 ESG �
 <summary><h2>3. 투입 관리</h2></summary>
 <br/>
 
+[투입 관리 페이지 시연 영상 바로가기](https://github.com/beyond-sw-camp/be24-fin-Intelli_J-DnDn-FE/wiki/%ED%88%AC%EC%9E%85%EA%B4%80%EB%A6%AC-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%99%94%EB%A9%B4)
+
+<br/>
+
 투입 관리 영역은 현장 근무자와 작업구역별 인력 배치를 관리하는 화면입니다.
 
 ### 👷 근무자 관리
